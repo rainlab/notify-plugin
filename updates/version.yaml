@@ -11,3 +11,4 @@ v1.1.1: Fixes missing template bug when saving notification rule
 v1.1.2: Fixes collisions with language keys in compose mail action
 v1.2.0: Adds delayed execution to actions
 v1.2.1: Improve support with October v3
+v1.2.2: Allow composer/installers 2
